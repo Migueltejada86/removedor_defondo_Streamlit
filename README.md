@@ -1,8 +1,8 @@
 # 🧠 AI Background Remover PRO
 
-Una aplicación web potente y minimalista construida con **Streamlit** y **Python** que utiliza Inteligencia Artificial para eliminar el fondo de cualquier imagen de forma instantánea.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://removedor-de-fondo-app.streamlit.app/)
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](TU_URL_DE_STREAMLIT_CLOUD_AQUI)
+> **Accede a la aplicación en vivo aquí:** [removedor-de-fondo-app.streamlit.app](https://removedor-de-fondo-app.streamlit.app/)
 
 ## ✨ Características
 - **Procesamiento por Lotes:** Sube múltiples imágenes a la vez.
@@ -43,7 +43,9 @@ GitHub: @Migueltejada86 🐍x💻
 
 A powerful and minimalist web application built with **Streamlit** and **Python** that uses Artificial Intelligence to instantly remove the background from any image.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](YOUR_STREAMLIT_CLOUD_URL_HERE)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://removedor-de-fondo-app.streamlit.app/)
+
+> **Access the live app here:** [removedor-de-fondo-app.streamlit.app](https://removedor-de-fondo-app.streamlit.app/)
 
 ## ✨ Features
 - **Batch Processing:** Upload multiple images simultaneously.

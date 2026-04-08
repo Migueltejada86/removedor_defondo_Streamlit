@@ -71,5 +71,5 @@ A powerful and minimalist web application built with **Streamlit** and **Python*
     ```Bash
     streamlit run main.py
    
-## ✍️ Autor
+## ✍️ Author
 GitHub: @Migueltejada86 🐍x💻

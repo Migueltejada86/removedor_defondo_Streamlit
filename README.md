@@ -8,9 +8,6 @@ Una potente y minimalista aplicación web creada con Streamlit y Python que util
 >👉 [removedor-de-fondo-app.streamlit.app](https://removedor-de-fondo-app.streamlit.app/)
 
 ### 📸 Demostración
-
-*(Aquí vas a agregar 3-4 imágenes o un GIF)*
-
 **Ejemplo de uso:**
 
 ![Antes y Después - Ejemplo 1](assets/Animation.gif)

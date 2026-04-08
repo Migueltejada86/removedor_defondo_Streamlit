@@ -1,5 +1,7 @@
 # 🧠 AI Background Remover PRO
 
+Una potente y minimalista aplicación web creada con Streamlit y Python que utiliza inteligencia artificial para eliminar instantáneamente el fondo de cualquier imagen.
+
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://removedor-de-fondo-app.streamlit.app/)
 
 > **Accede a la aplicación en vivo aquí:** [removedor-de-fondo-app.streamlit.app](https://removedor-de-fondo-app.streamlit.app/)

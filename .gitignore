@@ -1,0 +1,19 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuración de PyCharm / IntelliJ
+.idea/
+
+# Archivos temporales y de subida (No queremos fotos de prueba en el repo)
+uploads/
+temp/
+__pycache__/
+
+# Versiones antiguas (Si ya tienes el main.py final, mejor dejarlas fuera)
+versions_archive/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
